@@ -22,12 +22,13 @@ Mechanical engineering graduate (B.E., Ramaiah Institute of Technology, Bengalur
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-lded-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/card-lded-light.svg">
-    <img src="assets/card-lded-dark.svg" width="49%" alt="Substrate preheat in L-DED of 18Ni300 maraging steel on SS304 — ongoing research at IISc; first-author paper in preparation; results after publication">
+    <img src="assets/card-lded-dark.svg" width="100%" alt="Substrate preheat in L-DED of 18Ni300 maraging steel on SS304 — ongoing research at IISc; first-author paper in preparation; results after publication">
   </picture>
+  <br><br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-a1n1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/card-a1n1-light.svg">
-    <img src="assets/card-a1n1-dark.svg" width="49%" alt="Clad geometry from process parameters — AI/ML on a public L-DED dataset; physics baselines versus Gaussian-process regression; in final review, repository public soon">
+    <img src="assets/card-a1n1-dark.svg" width="100%" alt="Clad geometry from process parameters — AI/ML on a public L-DED dataset; physics baselines versus Gaussian-process regression; in final review, repository public soon">
   </picture>
 </p>
 
