@@ -1,0 +1,184 @@
+{
+  "_help": "Edit this file, then run:  python tools/build_profile.py   (from the repository folder). Colour keys: blue, bronze, green, violet, straw, muted. Timeline types: feat, grad, pub, lead, award, init. Icons: mesh, code, git, scope, polish, vickers, sem, xrd.",
+  "banner": {
+    "name": "Praveen Radhakrishna",
+    "tagline": [
+      "Materials engineering · Metal additive manufacturing",
+      "Characterisation · Process simulation"
+    ],
+    "terminal": [
+      [
+        "$ whoami",
+        "research intern, Materials Engineering, IISc"
+      ],
+      [
+        "$ research --now",
+        "L-DED of 18Ni300 maraging steel"
+      ],
+      [
+        "$ learning",
+        "Python · Gaussian processes · Git"
+      ]
+    ]
+  },
+  "timeline": [
+    {
+      "date": "2026-12",
+      "type": "feat",
+      "text": "Q-Sadhana 2026 intern — MNCF, CeNSE, IISc",
+      "head": true
+    },
+    {
+      "date": "2026-06",
+      "type": "feat",
+      "text": "L-DED of 18Ni300 maraging steel: substrate preheat study (ongoing)"
+    },
+    {
+      "date": "2026-06",
+      "type": "grad",
+      "text": "B.E. Mechanical Engineering — Ramaiah Institute of Technology, Bengaluru"
+    },
+    {
+      "date": "2026-05",
+      "type": "pub",
+      "text": "Book chapter, CRC Press — Dendrite Growth Theories in Crystalline Solids (as R. Praveen)"
+    },
+    {
+      "date": "2026-01",
+      "type": "lead",
+      "text": "Undergraduate project: DED of maraging steel — team leader, four students"
+    },
+    {
+      "date": "2025",
+      "type": "award",
+      "text": "Best Experimental Presentation Award — IISc Open Day"
+    },
+    {
+      "date": "2025-03",
+      "type": "lead",
+      "text": "Mini project: heat treatment of EN24 steel — team leader"
+    },
+    {
+      "date": "2024-12",
+      "type": "pub",
+      "text": "Article, Indian Foundry Journal 70(12) (as R. Praveen)"
+    },
+    {
+      "date": "2024-10",
+      "type": "feat",
+      "text": "Research intern — LTRS, Dept. of Materials Engineering, IISc"
+    },
+    {
+      "date": "2022-08",
+      "type": "init",
+      "text": "B.E. Mechanical Engineering begins — Ramaiah Institute of Technology"
+    }
+  ],
+  "tools": [
+    {
+      "icon": "mesh",
+      "name": "Abaqus",
+      "level": "intermediate",
+      "colour": "blue"
+    },
+    {
+      "icon": "code",
+      "name": "Python",
+      "level": "learning",
+      "colour": "violet"
+    },
+    {
+      "icon": "git",
+      "name": "Git",
+      "level": "learning",
+      "colour": "violet"
+    },
+    {
+      "icon": "scope",
+      "name": "Optical microscopy",
+      "level": "hands-on",
+      "colour": "green"
+    },
+    {
+      "icon": "polish",
+      "name": "Metallography · EDM",
+      "level": "hands-on",
+      "colour": "green"
+    },
+    {
+      "icon": "vickers",
+      "name": "Vickers hardness",
+      "level": "hands-on",
+      "colour": "green"
+    },
+    {
+      "icon": "sem",
+      "name": "SEM · EDS · EBSD",
+      "level": "data analysis",
+      "colour": "bronze"
+    },
+    {
+      "icon": "xrd",
+      "name": "XRD",
+      "level": "data analysis",
+      "colour": "bronze"
+    }
+  ],
+  "tools_legend": "blue = intermediate · green = hands-on · bronze = data analysis (instruments run by others) · violet = learning · icons are my own drawings",
+  "cards": {
+    "lded": {
+      "title": "Substrate preheat in L-DED of 18Ni300",
+      "sub": "Research · IISc LTRS · maraging steel on SS304",
+      "accent": "blue",
+      "schematic": "heater",
+      "body": [
+        "How substrate preheating changes thermal",
+        "history, microstructure and hardness;",
+        "supported by an Abaqus/Standard",
+        "simulation of the process."
+      ],
+      "note": "Results will be shared after publication.",
+      "chips": [
+        [
+          "ongoing · paper in preparation",
+          "blue"
+        ],
+        [
+          "experiments",
+          "green"
+        ],
+        [
+          "Abaqus",
+          "violet"
+        ]
+      ]
+    },
+    "a1n1": {
+      "title": "Clad geometry from process parameters",
+      "sub": "AI/ML · single-track powder L-DED · IN625, Hastelloy X, 316L",
+      "accent": "bronze",
+      "schematic": "bead",
+      "body": [
+        "Physics baselines (mass balance, power laws)",
+        "vs Gaussian-process regression with",
+        "prediction intervals; grouped and",
+        "leave-one-alloy-out validation; 230 tests."
+      ],
+      "note": "",
+      "chips": [
+        [
+          "final review · public soon",
+          "bronze"
+        ],
+        [
+          "public data · CC BY 4.0",
+          "green"
+        ],
+        [
+          "Python",
+          "violet"
+        ]
+      ]
+    }
+  }
+}
